@@ -1,1 +1,1 @@
-Welcome to the heir-b-and-b wiki!
+Welcome to the Heir B&B wiki!
