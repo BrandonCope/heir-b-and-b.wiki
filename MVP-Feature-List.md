@@ -9,11 +9,21 @@
          - View spot details
          - click book to start process
 
+2. Reviews
+    * Logged in host
+       - delete all users post on the hosted page.
+
+    * Logged in user
+        - create a post
+        - view post on specific spot page
+        - edit post
+        - delete post
+
 2. Booking
      * Logged in user:
          - create booking
-         - edit booking
          - delete booking
 
       * Logged in host:
-         - Accept or deny booking
+         - Accept booking
+         - Deny booking (delete)
